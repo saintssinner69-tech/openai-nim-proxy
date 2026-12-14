@@ -33,7 +33,7 @@ const FOLD_SYSTEM_INTO_USER = false;
 
 // Model mapping (adjust based on available NIM models)
 const MODEL_MAPPING = {
-  'gpt-3.5-turbo': 'deepseek-ai/deepseek-v4.1-flash',
+  'gpt-3.5-turbo': 'moonshotai/kimi-k3.1-pro',
   'gpt-4': 'mistralai/mistral-large-4-1t-a52b',
   'gpt-4-turbo': 'z-ai/glm-5.3-flash',
   'gpt-4o': 'minimaxai/minimax-m3.1-flash',
